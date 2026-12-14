@@ -1,0 +1,76 @@
+{
+  "expo": {
+    "name": "Tallgrass",
+    "slug": "pokerole-v2",
+    "version": "4.0.12",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "backgroundColor": "#F4F3F9",
+    "primaryColor": "#F2545B",
+    "platforms": [
+      "android"
+    ],
+    "android": {
+      "package": "com.portaschede.pokerole",
+      "versionCode": 58,
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundImage": "./assets/adaptive-bg.png"
+      },
+      "softwareKeyboardLayoutMode": "resize",
+      "permissions": [
+        "android.permission.REQUEST_INSTALL_PACKAGES"
+      ],
+      "blockedPermissions": [
+        "android.permission.RECORD_AUDIO",
+        "android.permission.SYSTEM_ALERT_WINDOW",
+        "android.permission.WRITE_EXTERNAL_STORAGE"
+      ]
+    },
+    "plugins": [
+      [
+        "expo-splash-screen",
+        {
+          "backgroundColor": "#F4F3F9",
+          "image": "./assets/splash-logo.png",
+          "imageWidth": 200
+        }
+      ],
+      [
+        "expo-font",
+        {
+          "fonts": [
+            "./assets/fonts/BricolageGrotesque-Bold.ttf",
+            "./assets/fonts/BricolageGrotesque-ExtraBold.ttf",
+            "./assets/fonts/InstrumentSans-Regular.ttf",
+            "./assets/fonts/InstrumentSans-Medium.ttf",
+            "./assets/fonts/InstrumentSans-Bold.ttf",
+            "./assets/fonts/JetBrainsMono-Medium.ttf",
+            "./assets/fonts/JetBrainsMono-Bold.ttf",
+            "./assets/fonts/Bungee-Regular.ttf",
+            "./assets/fonts/Caveat-Bold.ttf",
+            "./assets/fonts/InstrumentSerif-Regular.ttf"
+          ]
+        }
+      ],
+      "expo-system-ui",
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "L'app usa le tue foto per l'immagine del personaggio dell'allenatore.",
+          "cameraPermission": false,
+          "microphonePermission": false
+        }
+      ],
+      "./plugins/withReleaseSigning.js",
+      "./plugins/withPhoneArchs.js",
+      [
+        "expo-secure-store",
+        {
+          "configureAndroidBackup": true
+        }
+      ]
+    ]
+  }
+}

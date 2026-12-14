@@ -1,0 +1,782 @@
+{
+"kw": {
+"single": [
+"Bersaglio singolo",
+"Bersaglia un solo personaggio, di solito un nemico."
+],
+"allfoes": [
+"Tutti i nemici nel raggio",
+"Bersaglia tutti i nemici nel raggio, fino al numero che il tuo Rank permette."
+],
+"tself": [
+"Bersaglio: sé stesso",
+"La mossa agisce sull’utilizzatore."
+],
+"ally": [
+"Un alleato",
+"Bersaglia un singolo alleato dalla tua parte."
+],
+"allies": [
+"Utilizzatore e alleati nel raggio",
+"Bersaglia te stesso e tutti gli alleati nel raggio, fino al numero che il tuo Rank permette."
+],
+"area": [
+"Mossa ad area",
+"Nessun bersaglio specifico: colpisce tutti nel raggio, alleati compresi, fino al numero massimo di bersagli del tuo Rank. Si può Parare (Contrasto) solo con un’altra mossa ad area."
+],
+"field": [
+"Campo di battaglia",
+"Bersaglia tutto il campo, la tua parte e quella nemica. Non si può Parare né Schivare."
+],
+"uside": [
+"Lato dell’utilizzatore",
+"Bersaglia solo la tua parte del campo."
+],
+"fside": [
+"Lato nemico",
+"Bersaglia solo la parte del campo avversaria."
+],
+"rfoe": [
+"Nemico casuale",
+"Se ci sono più nemici, ne colpisce uno a caso (dado, moneta… a scelta del Master)."
+],
+"lowacc": [
+"Bassa precisione",
+"Togli il numero indicato di successi al tiro di Precisione. Si somma alla difficoltà delle azioni multiple."
+],
+"hicrit": [
+"Brutto colpo facile",
+"Per un colpo critico servono 2 successi extra invece di 3."
+],
+"lethal": [
+"Letale",
+"Con la regola opzionale Danno Letale può infliggere danno letale, solo se viene dato l’ordine “Senza pietà”. Non è mai di default."
+],
+"never": [
+"Mai a vuoto",
+"Non può essere Schivata. Può ancora essere Parata e il tiro di Precisione può comunque fallire."
+],
+"ranged": [
+"A distanza",
+"Nessun contatto fisico tra utilizzatore e bersaglio. Le mosse Speciali sono sempre considerate a distanza."
+],
+"unique": [
+"Unica",
+"Mossa esclusiva di un Pokémon: non può essere copiata, scambiata, ignorata o sovrascritta dalla maggior parte di mosse e abilità."
+],
+"blocks": [
+"Blocca",
+"Il bersaglio non può lasciare il campo, cambiare Pokémon né essere richiamato per la durata indicata. Impedisce anche gli effetti delle mosse di scambio."
+],
+"hazard": [
+"Trappola d’ingresso",
+"Trappola sul lato nemico: colpisce chiunque entri in campo dopo; chi è già in campo non è colpito."
+],
+"ffield": [
+"Campo di forza",
+"Effetto che resta dalla parte dell’utilizzatore e riduce i danni a tutti. Durata, quantità e categoria sono nella mossa; campi che riducono la stessa categoria non si sommano."
+],
+"succ": [
+"Azioni successive",
+"Puoi ripetere la stessa mossa fino a 5 volte in un solo turno, tutte sullo stesso bersaglio."
+],
+"dbl": [
+"Doppia azione",
+"Puoi usare la stessa mossa fino a 2 volte per turno."
+],
+"tri": [
+"Tripla azione",
+"Puoi usare la stessa mossa fino a 3 volte per turno."
+],
+"rampage": [
+"Furia",
+"Furia: la mossa si usa fino a 3 volte di fila per Round, solo nel tuo turno o come Contrasto. Durante la furia non puoi Schivare né fare altro; alla fine l’utilizzatore diventa Confuso."
+],
+"react": [
+"Reazione",
+"Puoi usare la mossa come Reazione."
+],
+"late": [
+"Reazione tardiva",
+"Puoi usare la mossa come Reazione Tardiva: si risolve dopo l’azione principale."
+],
+"scene": [
+"Dura tutta la scena",
+"L’effetto dura tutta la scena o finché il Pokémon non lascia il campo. Se riusata non si sovrappone: conta l’ultima."
+],
+"dur": [
+"Durata",
+"L’effetto dura il numero di Round indicato (si conta alla fine del Round) e non riparte se rieseguita finché è attivo."
+],
+"sound": [
+"Mossa sonora",
+"Basata sul suono: ignora Sostituto, Campo di forza e Copertura. Interagisce con certe Abilità."
+],
+"bite": [
+"Mossa di morso",
+"Basata sul mordere: beneficia dell’Abilità Ferromascella."
+],
+"cutter": [
+"Mossa tagliente",
+"Basata sul tagliare: beneficia dell’Abilità Affilama."
+],
+"fist": [
+"Mossa di pugno",
+"Basata sui pugni: beneficia dell’Abilità Ferropugno."
+],
+"proj": [
+"Mossa proiettile",
+"Basata su un oggetto lanciato: viene fermata dall’Abilità Antiproiettile."
+],
+"wind": [
+"Mossa di vento",
+"Basata sulle correnti d’aria: potenzia chi ha l’Abilità Energia Eolica."
+],
+"powder": [
+"Mossa di polvere",
+"Usa polveri e spore: i Pokémon Erba sono immuni e non subiscono danni né effetti."
+],
+"shield": [
+"Mossa scudo",
+"Può essere usata come Reazione e ridurre i danni subiti fino a zero. Una sola per Round: ogni uso consecutivo aggiunge Low Precisione 2, 4, …"
+],
+"charge": [
+"Mossa a carica",
+"Richiede due azioni: la prima per caricare (tiro di Precisione), la seconda per scatenarla. Mentre carica puoi Schivare; può essere usata per Parare senza caricarla."
+],
+"switcher": [
+"Mossa di scambio",
+"Permette di cambiare Pokémon (per l’utilizzatore) o di costringere il nemico a cambiare. Un solo effetto Scambio per Round e per Allenatore."
+],
+"copy": [
+"Mossa copia",
+"Copia un’altra mossa: stessa categoria, potenza ed effetti; cambia solo la Precisione. Le mosse Uniche non si copiano."
+],
+"ongoing": [
+"Danno continuo",
+"A fine Round tira 2 dadi di danno senza tipo contro il bersaglio. Più fonti non si sommano: conta la prima."
+],
+"chance": [
+"Dadi Probabilità",
+"Dadi Fortuna: non servono per le azioni ma per la possibilità che l’effetto scatti. Basta un 6 su uno dei dadi; più dadi, più probabilità."
+],
+"recharge": [
+"Deve ricaricarsi",
+"Dopo aver colpito, l’utilizzatore spende la prima azione del Round successivo per ricaricarsi. Si somma se usata più volte."
+],
+"setdmg": [
+"Danno fisso",
+"Infligge il numero indicato di danni fissi, ignorando difese e altri fattori."
+],
+"buff": [
+"Aumenta",
+"Aumenta l’Attributo/Tratto indicato. Temporaneo (scena o fino al richiamo), non si cumula sullo stesso valore (vale il modificatore più alto), massimo 10."
+],
+"debuff": [
+"Riduce",
+"Riduce l’Attributo/Tratto indicato. Temporaneo, non si cumula sullo stesso valore, minimo 1."
+],
+"bheal": [
+"Cura base",
+"Cura 3 PS (anche danno letale). Dopo un tiro di Precisione riuscito spendi 1 Volontà Point per attivarla."
+],
+"cheal": [
+"Cura completa",
+"Cura 5 PS (anche danno letale). Dopo un tiro di Precisione riuscito spendi 1 Volontà Point per attivarla."
+],
+"burn": [
+"Scottatura",
+"Scottatura (1°, 2°, 3° grado): danni a fine Round che peggiorano col grado. Si cura con prove di Destrezza + Atletica. Fuoco è immune."
+],
+"poison": [
+"Veleno",
+"2 danni a fine Round. Immuni: Veleno e Acciaio. Iperveleno: danno crescente ogni Round."
+],
+"para": [
+"Paralisi",
+"Il soggetto perde 2 punti di Destrezza per 12 ore. Immuni: Elettro."
+],
+"sleep": [
+"Sonno",
+"Non può agire finché non si sveglia: a inizio turno tira Percezione e deve sommare 5 successi (conta come azione)."
+],
+"freeze": [
+"Congelamento",
+"Bloccato in un blocco di ghiaccio (5 PS, Difesa e Sp. Difesa 2): non può agire finché non si rompe o si scioglie. Immuni: Ghiaccio."
+],
+"flinch": [
+"Tentennamento",
+"Il soggetto spreca l’Azione del prossimo turno e non può usare Reazioni fino ad allora. Un solo Tentennamento per Round."
+],
+"confuse": [
+"Confusione",
+"Toglie 1 (Starter–Standard), 2 (Advanced–Ace) o 3 (Master+) successi a tutti i tiri azione; se l’azione fallisce il soggetto subisce 1 danno."
+],
+"love": [
+"Infatuazione",
+"Infatuato: contro il nemico amato si trattiene a meno di fare almeno 3 successi con Lealtà/Percezione."
+]
+},
+"re": [
+[
+"Bersaglio [Ss]ingolo",
+"single"
+],
+[
+"Bersaglia [Tt]utti gli [Aa]vversari a [Pp]ortata",
+"allfoes"
+],
+[
+"Su Sé Stesso",
+"tself"
+],
+[
+"Bersaglia [Uu]n Alleato",
+"ally"
+],
+[
+"Bersaglia il Lato dell’Utilizzatore",
+"uside"
+],
+[
+"Bersaglia il Lato dell’Avversario",
+"fside"
+],
+[
+"Bersaglia il Campo di Lotta",
+"field"
+],
+[
+"Bersaglia Avversario Casuale",
+"rfoe"
+],
+[
+"Mossa ad Area",
+"area"
+],
+[
+"Bassa Precisione(?: \\d)?",
+"lowacc"
+],
+[
+"Critico Elevato",
+"hicrit"
+],
+[
+"Danno Letale",
+"lethal"
+],
+[
+"Inevitabile",
+"never"
+],
+[
+"A Distanza",
+"ranged"
+],
+[
+"Mossa Esclusiva",
+"unique"
+],
+[
+"Blocca",
+"blocks"
+],
+[
+"Trappole all’Entrata in Campo",
+"hazard"
+],
+[
+"Camp[oi] di [Ff]orza",
+"ffield"
+],
+[
+"Azioni Successive",
+"succ"
+],
+[
+"Azione Doppia",
+"dbl"
+],
+[
+"Azione Tripla",
+"tri"
+],
+[
+"Frenesia",
+"rampage"
+],
+[
+"Reazione Tardiva(?: \\d)?",
+"late"
+],
+[
+"Per l’Intera Durata della Scena|Dura per l’Intera Scena",
+"scene"
+],
+[
+"Durata \\d+ Round",
+"dur"
+],
+[
+"Tipo Suono",
+"sound"
+],
+[
+"Tipo Morso",
+"bite"
+],
+[
+"Tipo Taglio",
+"cutter"
+],
+[
+"Tipo Pugno",
+"fist"
+],
+[
+"Tipo Proiettile",
+"proj"
+],
+[
+"Tipo Vento",
+"wind"
+],
+[
+"Tipo Polvere",
+"powder"
+],
+[
+"Tipo Scudo",
+"shield"
+],
+[
+"Mossa Caricata",
+"charge"
+],
+[
+"Mossa Copia",
+"copy"
+],
+[
+"Danno Continuo",
+"ongoing"
+],
+[
+"[Dd]ad[oi] Opportunità",
+"chance"
+],
+[
+"Ricarica Necessaria",
+"recharge"
+],
+[
+"Cura Semplice",
+"bheal"
+],
+[
+"Cura Completa",
+"cheal"
+],
+[
+"Aument[ao]",
+"buff"
+],
+[
+"Ridu(?:ce|ci|rre)",
+"debuff"
+],
+[
+"Bruciatur[ae](?: di \\d° Grado)?",
+"burn"
+],
+[
+"Avvelen\\w+",
+"poison"
+],
+[
+"Paralizz\\w+|Paralisi",
+"para"
+],
+[
+"Addorment\\w+",
+"sleep"
+],
+[
+"Congel\\w+",
+"freeze"
+],
+[
+"Tentenn\\w+",
+"flinch"
+],
+[
+"Confu\\w+|Confonde\\w*",
+"confuse"
+],
+[
+"Infatuazione",
+"love"
+],
+[
+"Single Ta[rg]+et",
+"single"
+],
+[
+"All Foes in Range|All foes in Range|all Foes in Range|all foes in Range",
+"allfoes"
+],
+[
+"Target Self",
+"tself"
+],
+[
+"One Ally",
+"ally"
+],
+[
+"User and Allies in Range|All Allies in Range|Allies in Range",
+"allies"
+],
+[
+"Area (?:Move|attack)",
+"area"
+],
+[
+"Battlefield",
+"field"
+],
+[
+"User[’']s [Ss]ide of the [Ff]ield",
+"uside"
+],
+[
+"Foe[’']s [Ss]ide of the [Ff]ield",
+"fside"
+],
+[
+"Random [Ff]oe",
+"rfoe"
+],
+[
+"Low Ac\\w+ (?:\\d|X)|Low Accuracy",
+"lowacc"
+],
+[
+"High Critical",
+"hicrit"
+],
+[
+"Lethal",
+"lethal"
+],
+[
+"Never Miss",
+"never"
+],
+[
+"Ranged",
+"ranged"
+],
+[
+"Unique",
+"unique"
+],
+[
+"Blocks",
+"blocks"
+],
+[
+"Entry Hazards?",
+"hazard"
+],
+[
+"Force Field",
+"ffield"
+],
+[
+"Successive Actions",
+"succ"
+],
+[
+"Double Action",
+"dbl"
+],
+[
+"Triple Action",
+"tri"
+],
+[
+"Rampage",
+"rampage"
+],
+[
+"Late Reaction",
+"late"
+],
+[
+"Reaction(?= \\d)",
+"react"
+],
+[
+"Whole Scene Duration",
+"scene"
+],
+[
+"Duration(?: of)? \\d+ Rounds?",
+"dur"
+],
+[
+"Sound Move",
+"sound"
+],
+[
+"Bite Move",
+"bite"
+],
+[
+"Cutter Move",
+"cutter"
+],
+[
+"Fist Move",
+"fist"
+],
+[
+"Projectile Move",
+"proj"
+],
+[
+"Wind Move",
+"wind"
+],
+[
+"Powder Move",
+"powder"
+],
+[
+"Shield Move",
+"shield"
+],
+[
+"Charge Move",
+"charge"
+],
+[
+"Switcher Move",
+"switcher"
+],
+[
+"Copy Move",
+"copy"
+],
+[
+"Ongoing Damage",
+"ongoing"
+],
+[
+"Chanc\\w* Di(?:ce|e)",
+"chance"
+],
+[
+"Must Recharge",
+"recharge"
+],
+[
+"Set Damage",
+"setdmg"
+],
+[
+"Basic Heal",
+"bheal"
+],
+[
+"Complete Heal",
+"cheal"
+],
+[
+"Increase",
+"buff"
+],
+[
+"Reduce",
+"debuff"
+],
+[
+"(?:1st|2nd|3rd) Degree Burn|Burn",
+"burn"
+],
+[
+"Badly Poison|Poison",
+"poison"
+],
+[
+"Paraly[sz]e|Paralysis",
+"para"
+],
+[
+"Sleep|Asleep",
+"sleep"
+],
+[
+"Frozen|Freeze",
+"freeze"
+],
+[
+"Fl[iy]nch|Flich",
+"flinch"
+],
+[
+"Confus\\w+|Confuse",
+"confuse"
+],
+[
+"In Love",
+"love"
+],
+[
+"Bersaglio singolo",
+"single"
+],
+[
+"[Tt]utti i nemici (?:a portata|nel raggio)",
+"allfoes"
+],
+[
+"Bersaglio: sé stesso",
+"tself"
+],
+[
+"[Ll]’utilizzatore e gli alleati a portata|alleati a portata",
+"allies"
+],
+[
+"[Ll]ato del campo dell’utilizzatore",
+"uside"
+],
+[
+"[Ll]ato del campo nemico",
+"fside"
+],
+[
+"[Cc]ampo di battaglia",
+"field"
+],
+[
+"Bassa Precisione(?: \\d)?",
+"lowacc"
+],
+[
+"Critico alto",
+"hicrit"
+],
+[
+"Letal[ei]",
+"lethal"
+],
+[
+"Mai a vuoto",
+"never"
+],
+[
+"[Aa] distanza",
+"ranged"
+],
+[
+"Abilità unica|Mossa unica",
+"unique"
+],
+[
+"[Tt]rappol[ae] d’ingresso",
+"hazard"
+],
+[
+"Camp[oi] di forza",
+"ffield"
+],
+[
+"Reazione tardiva(?: \\d)?",
+"late"
+],
+[
+"Reazione(?= ?\\d)",
+"react"
+],
+[
+"Durata: intera scena",
+"scene"
+],
+[
+"Durata:? \\d+ round",
+"dur"
+],
+[
+"basat[ae] sul suono",
+"sound"
+],
+[
+"mosse? scudo",
+"shield"
+],
+[
+"[Mm]oss[ae] di scambio",
+"switcher"
+],
+[
+"[Dd]ann[oi] continu[oi]",
+"ongoing"
+],
+[
+"dad[oi] Probabilità",
+"chance"
+],
+[
+"Cura base",
+"bheal"
+],
+[
+"Cur[ae] complet[ae]",
+"cheal"
+],
+[
+"[Aa]ument(?:are|a)",
+"buff"
+],
+[
+"[Rr]idu(?:rre|ci|ce)",
+"debuff"
+],
+[
+"[Ss]cottatur[ae](?: di \\d° grado)?",
+"burn"
+],
+[
+"[Aa]vvelen\\w+",
+"poison"
+],
+[
+"[Pp]aralizz\\w+|Paralisi",
+"para"
+],
+[
+"[Aa]ddorment\\w+|Sonno",
+"sleep"
+],
+[
+"[Cc]ongel\\w+",
+"freeze"
+],
+[
+"[Tt]entenn\\w+",
+"flinch"
+],
+[
+"[Cc]onfus\\w+|[Cc]onfonde\\w*",
+"confuse"
+],
+[
+"Infatuazione|innamorare",
+"love"
+]
+]
+}
